@@ -3,9 +3,10 @@
 
 **Economics Researcher | Development Economics | Health Economics | Applied Research**
 
-I am an Economics researcher with academic training in Economics and research experience in applied economic analysis, survey design, and data-driven research. My work focuses on development challenges, health outcomes, gender inequality, and environmental risks, particularly in the context of Bangladesh.
+I am an Economics researcher with academic training in Economics and experience in applied research, quantitative data analysis, survey design, and geospatial analysis. My research interests focus on development challenges, health outcomes, gender inequality, and environmental risks, particularly in the context of Bangladesh.
 
 ## Research Interests
+
 - Development Economics
 - Health Economics
 - Gender and Economic Inequality
@@ -13,39 +14,54 @@ I am an Economics researcher with academic training in Economics and research ex
 - Public Health and Social Outcomes
 - Applied Microeconomics
 
+## Research Experience
+
+**Research Experience | Applied Economic Research**
+
+- Designed and developed structured research questionnaires using KoboToolbox and XLSForm.
+- Led and supervised two field research teams during primary data collection.
+- Conducted quantitative data analysis, data cleaning, and statistical interpretation.
+- Contributed to research reporting and delivered findings within project deadlines.
+- Presented research findings titled *"Flood-Induced Health Challenges for Women and Children"* at the 5th East West Economics Research Conclave, East West University.
+
 ## Research & Technical Skills
 
-- **Research:** Questionnaire Design, Field Research, Literature Review, Research Reporting
-- **Quantitative Analysis:** Econometric Analysis, Statistical Analysis, Data Cleaning
+- **Research Methods:** Questionnaire Design, Field Research, Literature Review, Research Reporting
+- **Quantitative Analysis:** Econometric Analysis, Statistical Analysis, Data Cleaning, Marginal Effects
 - **Geospatial Analysis:** Google Earth Engine (GEE), Sentinel-1 SAR, Flood Mapping
-- **Survey Tools:** KoboToolbox, XLSForm
-- **Software:** STATA, SPSS, Microsoft Excel
+- **Survey & Data Collection:** KoboToolbox, XLSForm
+- **Software & Tools:** STATA, SPSS, Microsoft Excel
 
 ## Selected Research Projects
 
-### 1. Flood Mapping and Spatial Analysis
-Satellite-based flood inundation mapping and seasonal water analysis using Google Earth Engine and Sentinel-1 SAR imagery.
+### 1. Satellite-Based Flood Mapping and Spatial Analysis
 
-[View Project](https://github.com/nusrat-5/sonagazi-flood-mapping)
+Conducted satellite-based flood inundation mapping and seasonal water analysis using Google Earth Engine and Sentinel-1 SAR imagery, focusing on spatial and temporal patterns of inundation in Sonagazi, Feni, Bangladesh.
 
-### 2. Household Survey Questionnaire Design
-Designed a structured, bilingual household survey instrument using KoboToolbox, including questionnaire structuring and digital XLSForm development.
+**Tools:** Google Earth Engine | JavaScript | Sentinel-1 SAR
 
-[View Project](https://github.com/nusrat-5/flood-affected-household-survey)
+[View Project Repository](https://github.com/nusrat-5/sonagazi-flood-mapping)
 
-## Research Experience
+### 2. Flood-Affected Household Survey Questionnaire Design
 
-- Research Assistant
-- Questionnaire development and field research coordination
-- Quantitative data analysis and research reporting
-- Presented research findings at the 5th East West Economics Research Conclave.
+Designed a structured, bilingual household survey instrument for research examining flood-related health challenges. Developed the questionnaire structure and converted it into a digital XLSForm using KoboToolbox.
+
+**Tools:** KoboToolbox | XLSForm | Microsoft Excel
+
+[View Project Repository](https://github.com/nusrat-5/flood-affected-household-survey)
+
+*Selected questionnaire sections are publicly available as samples. The complete research instrument is not shared to protect research materials and privacy.*
 
 ## Education
 
-- Master of Social Science (MSS) in Economics
-- Bachelor of Social Science (BSS) in Economics
+**Master of Social Science (MSS) in Economics**  
+Shahjalal University of Science and Technology (SUST)
+
+**Bachelor of Social Science (BSS) in Economics**  
+Shahjalal University of Science and Technology (SUST)
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/nusrateva/)
-- Email: Available upon request
+- **LinkedIn:** [Nusrat Jahan Eva](https://www.linkedin.com/in/nusrateva/)
+- **Email:** nusrateva650@gmail.com
+- **GitHub:** [nusrat-5](https://github.com/nusrat-5)
